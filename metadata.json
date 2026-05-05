@@ -1,0 +1,5 @@
+{
+  "name": "Vehicle Photo Selector AI",
+  "description": "An AI-powered tool to compare pairs of vehicle photos and select the one with the most complete car body and clearest license plate.",
+  "requestFramePermissions": []
+}
